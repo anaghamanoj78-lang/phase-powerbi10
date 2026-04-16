@@ -1,0 +1,3 @@
+The total sales is the sum of all scores of students,
+but the total mark shows the only t portion of sales coming from students,
+which is smaller beacause it is filtered to a specific category
